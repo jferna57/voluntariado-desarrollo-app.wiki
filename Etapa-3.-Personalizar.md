@@ -26,7 +26,8 @@ Manos a la obra.
 
 - Y ahora tendremos que añadir el siguiente código:
 
-`Button button = (Button) findViewById(R.id.button);
+`
+        Button button = (Button) findViewById(R.id.button);
 
         button.setOnClickListener(new View.OnClickListener() {
 
@@ -45,4 +46,5 @@ Manos a la obra.
                 }
 
             }
-        });`
+        });
+`
