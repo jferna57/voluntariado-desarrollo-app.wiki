@@ -10,6 +10,13 @@ Aquí os presento una guía de tipo "Hello World" para ayudaros a seguir la sesi
 
 ## Tutorial
 
+Este tutorial está formado por 3 etapas:
+
+- Etapa 1. Creación de la aplicación móvil.
+- Etapa 2. Ejecución en el emulador
+- Etapa 3. Personalización.
+
+
 - Arrancar el programa android studio y seleccionar la opción crear nuevo proyecto:
 
 ![Paso 1](https://dl.dropboxusercontent.com/u/945696/curso-voluntariado-ricoh/Selecci%C3%B3n_004.png)
