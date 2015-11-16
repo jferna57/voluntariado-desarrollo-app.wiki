@@ -19,3 +19,4 @@ Manos a la obra.
 ![Paso 5](https://dl.dropboxusercontent.com/u/945696/curso-voluntariado-ricoh/Selecci%C3%B3n_021.png)
 
 ![Paso 6](https://dl.dropboxusercontent.com/u/945696/curso-voluntariado-ricoh/Selecci%C3%B3n_022.png)
+
