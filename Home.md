@@ -46,5 +46,6 @@ Aquí os presento una guía de tipo "Hello World" para ayudaros a seguir la sesi
 ![Paso 11](https://dl.dropboxusercontent.com/u/945696/curso-voluntariado-ricoh/Selecci%C3%B3n_014.png)
 ![Paso 12](https://dl.dropboxusercontent.com/u/945696/curso-voluntariado-ricoh/Selecci%C3%B3n_015.png)
 
-- Cuando hayamos creado nuestro emulador, ya tendremos la posibilidad de seleccionarlo y ejecutar nuestra aplicación en el:
+- Cuando hayamos creado nuestro emulador, ya tendremos la posibilidad de seleccionarlo y ejecutar nuestra aplicación en el, y nos deberá aparecer la siguiente pantalla:
 
+![Paso 13](https://dl.dropboxusercontent.com/u/945696/curso-voluntariado-ricoh/Selecci%C3%B3n_016.png)
