@@ -20,3 +20,29 @@ Manos a la obra.
 
 ![Paso 6](https://dl.dropboxusercontent.com/u/945696/curso-voluntariado-ricoh/Selecci%C3%B3n_022.png)
 
+- A continuación, debemos ir al fichero MainActivity.java que y hacer doble click:
+
+![Paso 7](https://dl.dropboxusercontent.com/u/945696/curso-voluntariado-ricoh/Selecci%C3%B3n_023.png)
+
+- Y ahora tendremos que añadir el siguiente código:
+
+`Button button = (Button) findViewById(R.id.button);
+
+        button.setOnClickListener(new View.OnClickListener() {
+
+            @Override
+            public void onClick(View v) {
+
+                EditText name = (EditText) findViewById(R.id.nameText);
+
+                if (name.length() > 0) {
+
+                    String message = "Hello " + name.getText().toString();
+                    Toast.makeText(MainActivity.this, message, Toast.LENGTH_SHORT).show();
+
+                } else {
+                    Toast.makeText(MainActivity.this, "Please introduce your name", Toast.LENGTH_SHORT).show();
+                }
+
+            }
+        });`
