@@ -1,8 +1,8 @@
 # Bienvenidos!
 
-## Introducción.
+Hola a tod@s.
 
-Pequeña guía de tipo "Hello World" para ayudar a los alumnos del programa de voluntariado corporativo de Ricoh Spain a desarrollar una app móvil.
+Aquí os presento una guía de tipo "Hello World" para ayudaros a seguir la sesión del programa de voluntariado corporativo de Ricoh Spain. Durante la sesión de hoy veremos como crear una aplicación móvil sencilla.
 
 ## Pre-Requisitos.
 * http://developer.android.com/develop/index.html
@@ -10,7 +10,7 @@ Pequeña guía de tipo "Hello World" para ayudar a los alumnos del programa de v
 
 ## Tutorial
 
-- Arrancar el android studio y seleccionar la opción crear nuevo proyecto:
+- Arrancar el programa android studio y seleccionar la opción crear nuevo proyecto:
 
 ![Paso 1](https://dl.dropboxusercontent.com/u/945696/curso-voluntariado-ricoh/Selecci%C3%B3n_004.png)
 
@@ -29,3 +29,7 @@ Pequeña guía de tipo "Hello World" para ayudar a los alumnos del programa de v
 - Y como último paso, nos pide que le demos nombre la primera actividad:
 
 ![Paso 5](https://dl.dropboxusercontent.com/u/945696/curso-voluntariado-ricoh/Selecci%C3%B3n_008.png)
+
+Si habeis seguido correctamente los pasos anteriores, os debería aparecer una pantalla de este estilo:
+
+![Paso 6](https://dl.dropboxusercontent.com/u/945696/curso-voluntariado-ricoh/Selecci%C3%B3n_009.png)
