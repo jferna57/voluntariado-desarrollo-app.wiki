@@ -47,3 +47,7 @@ Manos a la obra.
             }
         });
 `
+
+- Una vez copiado este fragmento de código, debería tener el siguiente aspecto:
+
+![Paso 8](https://dl.dropboxusercontent.com/u/945696/curso-voluntariado-ricoh/Selecci%C3%B3n_024.png)
