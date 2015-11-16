@@ -30,6 +30,8 @@ Aquí os presento una guía de tipo "Hello World" para ayudaros a seguir la sesi
 
 ![Paso 5](https://dl.dropboxusercontent.com/u/945696/curso-voluntariado-ricoh/Selecci%C3%B3n_008.png)
 
-Si habeis seguido correctamente los pasos anteriores, os debería aparecer una pantalla de este estilo:
+- Si habéis seguido correctamente los pasos anteriores, os debería aparecer una pantalla de este estilo:
 
 ![Paso 6](https://dl.dropboxusercontent.com/u/945696/curso-voluntariado-ricoh/Selecci%C3%B3n_009.png)
+
+
