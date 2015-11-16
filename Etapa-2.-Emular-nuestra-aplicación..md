@@ -1,3 +1,7 @@
+Ahora que ya hemos creado nuestra aplicación, vamos a aprender como emular nuestra aplicación para ver el aspecto que tendría.
+
+Para ello, seguimos los siguientes pasos:
+ 
 - Con estos sencillos pasos, hemos desarrollado nuestra primera aplicación móvil y ahora vamos a ejecutarla para ver que aspecto tiene en un emulador de teléfono móvil. Para ello, debemos clickar sobre este botón:
 
 ![Paso 7](https://dl.dropboxusercontent.com/u/945696/curso-voluntariado-ricoh/Selecci%C3%B3n_010.png)
