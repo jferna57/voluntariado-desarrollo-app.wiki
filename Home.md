@@ -5,8 +5,8 @@ Hola a tod@s.
 Aquí os presento una guía de tipo "Hello World" para ayudaros a seguir la sesión del programa de voluntariado corporativo de Ricoh Spain. Durante la sesión de hoy veremos como crear una aplicación móvil sencilla.
 
 ## Pre-Requisitos.
-* http://developer.android.com/develop/index.html
-* http://www.oracle.com/technetwork/java/javase/downloads/index-jsp-138363.html
+* [Android Studio](http://developer.android.com/develop/index.html)
+* [Oracle JDK](http://www.oracle.com/technetwork/java/javase/downloads/index-jsp-138363.html)
 
 ## Tutorial.
 
