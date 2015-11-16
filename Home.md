@@ -12,10 +12,9 @@ Aquí os presento una guía de tipo "Hello World" para ayudaros a seguir la sesi
 
 Este tutorial está formado por 3 etapas:
 
-- [Etapa 1. Crear la aplicación móvil](Etapa-1.-Crear-la-aplicaci%C3%B3n-m%C3%B3vil.)
-- Etapa 1. Crear la aplicación móvil.
-- Etapa 2. Emular nuestra aplicación.
-- Etapa 3. Personalizar.
+- [Etapa 1. Crear la aplicación móvil](Etapa-1.-Crear-la-aplicaci%C3%B3n-m%C3%B3vil)
+- [Etapa 2. Emular nuestra aplicación.]()
+- [Etapa 3. Personalizar.]()
 
 
 
