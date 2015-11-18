@@ -2,7 +2,7 @@
 
 Hola a tod@s.
 
-Aquí os presento una guía de tipo "Hello World" para ayudaros a seguir la sesión del programa de voluntariado corporativo de Ricoh Spain. Durante la sesión de hoy veremos como crear una aplicación móvil sencilla.
+Aquí tenéis una guía de tipo "Hello World" para ayudaros a seguir la sesión del programa de voluntariado corporativo de Ricoh Spain. Durante la sesión de hoy veremos como crear una aplicación móvil sencilla.
 
 ## Pre-Requisitos.
 * [Android Studio](http://developer.android.com/develop/index.html)
