@@ -28,6 +28,7 @@ Manos a la obra.
 
 `      
         Button button = (Button) findViewById(R.id.button);
+
         button.setOnClickListener(new View.OnClickListener() {
 
         @Override
