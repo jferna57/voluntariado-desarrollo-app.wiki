@@ -26,14 +26,17 @@ Manos a la obra.
 
 - Y ahora tendremos que añadir el siguiente código:
 
-`       Button button = (Button) findViewById(R.id.button);
+``a``
+
+``
+        Button button = (Button) findViewById(R.id.button);
 
         button.setOnClickListener(new View.OnClickListener() {
 
             @Override
             public void onClick(View v) {
 
-                EditText name = (EditText) findViewById(R.id.nameText);
+                EditText name = (EditText) findViewById(R.id.editText);
 
                 if (name.length() > 0) {
 
@@ -46,8 +49,8 @@ Manos a la obra.
 
             }
         });
-`
 
+``
 - Una vez copiado este fragmento de código, debería tener el siguiente aspecto:
 
 ![Paso 8](https://dl.dropboxusercontent.com/u/945696/curso-voluntariado-ricoh/Selecci%C3%B3n_024.png)
