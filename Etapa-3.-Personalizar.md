@@ -28,28 +28,19 @@ Manos a la obra.
 
 ``a``
 
-``
-        Button button = (Button) findViewById(R.id.button);
-
+`` Button button = (Button) findViewById(R.id.button);
         button.setOnClickListener(new View.OnClickListener() {
-
             @Override
             public void onClick(View v) {
-
                 EditText name = (EditText) findViewById(R.id.editText);
-
                 if (name.length() > 0) {
-
                     String message = "Hello " + name.getText().toString();
                     Toast.makeText(MainActivity.this, message, Toast.LENGTH_SHORT).show();
-
                 } else {
                     Toast.makeText(MainActivity.this, "Please introduce your name", Toast.LENGTH_SHORT).show();
                 }
-
             }
         });
-
 ``
 - Una vez copiado este fragmento de código, debería tener el siguiente aspecto:
 
